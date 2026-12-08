@@ -1,0 +1,1 @@
+Sampled at 2fps: starts lying down, sits and picks up phone with left hand, clothing and room broadly stable. Phone stabilized late, approx final 1.5s; original date visibility >=2s requires later edit adjustment/overlay timing, not claimed solved. Proceed B: left-hand grip, grey cuff, charcoal trousers, morning light consistent with approved close-up. No reroll.

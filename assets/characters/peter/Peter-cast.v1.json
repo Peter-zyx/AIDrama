@@ -1,0 +1,56 @@
+{
+  "source": "Peter",
+  "lang": "zh",
+  "summary": "Peter 的独立真人角色美术包，以两张本人照片及本轮要求为依据。照片1固定身份，照片2补充校园感。仅整理视觉设定与 LTX 手动参考方案，没有剧情、年代或地点扩写。",
+  "characters": [
+    {
+      "id": "C01",
+      "name": "Peter",
+      "aliases": [],
+      "importance": "protagonist",
+      "oneLiner": "保留本人辨识度、清冷而温和的韩系校园男主。",
+      "persona": {
+        "gender": "男（用户指定角色方向）",
+        "ageRange": "年轻男大学生年龄感；准确年龄未知",
+        "identity": "本人角色的独立美术准备；无剧情职业或地域设定",
+        "appearance": "以照片1为准：近椭圆脸，下颌自然收窄但颏部有宽度；黑色较浓眉、自然眼形与眼距、较顺直鼻部与圆润鼻尖、较饱满嘴唇。黑发蓬松、额前轻微弯曲碎发。照片2仅补校园感。身高与全身体型未知。",
+        "personality": [
+          "清冷（目标气质）",
+          "温和（目标气质）",
+          "克制（目标气质）",
+          "靠谱（目标气质）"
+        ],
+        "temperament": "用户希望呈现的视觉气质，不由照片认定真实性格。",
+        "motivation": "未知；本次不创作剧情动机。",
+        "arc": "未设定；本次不启动集数制作。",
+        "relationships": [],
+        "evidence": [
+          "年龄感：年轻男大学生",
+          "不要把脸修得太尖、太假。"
+        ]
+      },
+      "image": {
+        "prompt": "Preserve the same person and exact facial proportions from the primary supplied photograph. A young male university-student appearance, oval facial outline, naturally tapering jaw with a softly rounded chin, dark full eyebrows, unchanged eye shape and spacing, a natural straight nasal contour and softly rounded nose tip, full lips with a gentle Cupid bow. Dense black hair with airy volume and loose slightly curved forehead strands. Relaxed expression. Front-facing head-and-shoulders portrait, grey blazer over a black collared shirt, neutral grey background and soft light. Subtle grooming only, without changing identity.",
+        "promptLocal": "保留主参考照片中同一人的五官比例。年轻男大学生年龄感；近椭圆脸、自然收窄但圆润的下巴、较浓黑眉、原有眼形眼距、自然顺直鼻部与圆润鼻尖、较饱满嘴唇及柔和唇峰。黑发蓬松，额前轻微弯曲碎发；表情放松。正面头肩、灰西装黑衬衫、中性灰背景与柔光，仅轻微整理，不改变身份。",
+        "negativePrompt": "different identity, altered facial proportions, pointed chin, enlarged eyes, pinched nose, over-smoothed skin, heavy makeup, dyed hair, mature facial styling, exaggerated clothing, plastic skin",
+        "tags": [
+          "campus",
+          "black hair",
+          "grey blazer",
+          "soft light",
+          "neutral background"
+        ],
+        "sheet": "Project adaptation: use separate single-person reference photographs, not a multi-view collage. Primary front head-and-shoulders photograph anchors identity. Optional three-quarter head-and-shoulders and upper-body views remain planned only; preserve the same facial proportions, black hair and natural age impression. Do not invent unseen profile or body anatomy as factual evidence."
+      },
+      "voice": {
+        "timbre": "未知；没有音频资料，本次不做音色设计。",
+        "pitch": "未知；没有音频资料，本次不做音色设计。",
+        "pace": "未知；没有音频资料，本次不做音色设计。",
+        "accent": "未知；没有音频资料，本次不做音色设计。",
+        "emotion": "未知；没有音频资料，本次不做音色设计。",
+        "referenceHint": "未知；没有音频资料，本次不做音色设计。",
+        "prompt": "Not specified. No audio reference supplied; voice design is outside this task."
+      }
+    }
+  ]
+}

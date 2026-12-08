@@ -1,0 +1,15 @@
+[transformers] You are using a model of type `qwen3_tts` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+  Initialized encoder codebooks
+Loaded speech tokenizer from /Users/zhouyuxuan/.cache/huggingface/hub/models--mlx-community--Qwen3-TTS-12Hz-0.6B-Base-bf16/snapshots/1eccf1cb2519b5a4e8a95b5f0544f3303568164f/speech_tokenizer
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-bf16",
+  "snapshot": "1eccf1cb2519b5a4e8a95b5f0544f3303568164f",
+  "reference": "assets/audio/voice-lab/references/sample-01/reference.wav",
+  "reference_text": "今天的天气还不错,我想出去走一走你准备好了就告诉我,我们不用着急对了,回来的时候记得买点水果,家里的橙子好像快吃完了",
+  "text": "你到了吗？我已经在楼下了，慢慢来，不着急。",
+  "sample_rate": 24000,
+  "duration_seconds": 4.48,
+  "elapsed_seconds": 11.057864957954735,
+  "seed": 42,
+  "status": "generated; human listening review pending"
+}

@@ -1,0 +1,175 @@
+[
+  {
+    "file": "01_人物原始设定/Peter/Peter_初中.png",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Peter_初中.png",
+    "sha256": "405aac22dd74040f6b8d7b7436e19214a63b7e0117c60eea70dcd0734f56f08e",
+    "bytes": 1736610,
+    "role": "用户提供人物.zip内原始PNG，已逐字节核对",
+    "original_archive": "/Users/zhouyuxuan/Downloads/人物.zip"
+  },
+  {
+    "file": "01_人物原始设定/Peter/Peter_高中.png",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Peter_高中.png",
+    "sha256": "7b3b8672ac65f9c02e28a5565f6ad300bbed17e88c5b22fa572232344e541b8a",
+    "bytes": 1696389,
+    "role": "用户提供人物.zip内原始PNG，已逐字节核对",
+    "original_archive": "/Users/zhouyuxuan/Downloads/人物.zip"
+  },
+  {
+    "file": "01_人物原始设定/Peter/Peter_大学.png",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Peter_大学.png",
+    "sha256": "bb7347de41e5c436b9070daab2b8954a8ff47aff4a3e7d49b44380d2a1ff2d54",
+    "bytes": 1668047,
+    "role": "用户提供人物.zip内原始PNG，已逐字节核对",
+    "original_archive": "/Users/zhouyuxuan/Downloads/人物.zip"
+  },
+  {
+    "file": "01_人物原始设定/Cici/Cici_初中.png",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Cici_初中.png",
+    "sha256": "71d843ebc8f0885ae6aaf27cb3beeab9b94455ade8b80d33e3c02b716519071b",
+    "bytes": 1681831,
+    "role": "用户提供人物.zip内原始PNG，已逐字节核对",
+    "original_archive": "/Users/zhouyuxuan/Downloads/人物.zip"
+  },
+  {
+    "file": "01_人物原始设定/Cici/Cici_高中.png",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Cici_高中.png",
+    "sha256": "8d4a99f85fa4a8ffb6235be94dcd1f22f5a01c4d8f3d6a2cd8d6d96828a64efe",
+    "bytes": 1712880,
+    "role": "用户提供人物.zip内原始PNG，已逐字节核对",
+    "original_archive": "/Users/zhouyuxuan/Downloads/人物.zip"
+  },
+  {
+    "file": "01_人物原始设定/Cici/Cici_大学.png",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Cici_大学.png",
+    "sha256": "84ae51515391536fb89b1223b3bf0277a619af4acaf5270289d7a5798abd91a9",
+    "bytes": 1692478,
+    "role": "用户提供人物.zip内原始PNG，已逐字节核对",
+    "original_archive": "/Users/zhouyuxuan/Downloads/人物.zip"
+  },
+  {
+    "file": "02_Imperial环境/IMG_2541_入口原始照片.HEIC",
+    "source": "/Users/zhouyuxuan/Downloads/IMG_2541.HEIC",
+    "sha256": "ad754d731c99929c20de122691516fffac4ce27c8c55b8b334c822974dfd6018",
+    "bytes": 1343828,
+    "role": "Director转换入口图所用原始照片；来源由对话命令记录核实"
+  },
+  {
+    "file": "02_Imperial环境/Imperial入口_方向修正_推荐使用.jpg",
+    "source": "episodes/EP01/exports/OPENING-UNIVERSITY-v07-retry-v01/references/entrance.jpg",
+    "sha256": "72a521df0b3ac48712167d360d84e31eaf44c4a49c2dda637e3172ce9bee08a6",
+    "bytes": 321565,
+    "role": "大学重做实际提交的方向修正版"
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/01_Peter_初中.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Peter_初中.jpg",
+    "sha256": "471dd3dd0542400a62f9c0aa69aba2fa293cd3cd2fae9a2cd854c1523963876d",
+    "bytes": 203911,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 1
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/02_Cici_初中.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Cici_初中.jpg",
+    "sha256": "977016f18952ea6b6e6ac672ed7e7e6a08c5ddb2993606fa7b1ec41673194429",
+    "bytes": 220372,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 2
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/03_Peter_高中.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Peter_高中.jpg",
+    "sha256": "1b12d36d35717ed6ba168eff1b056ef5f9dcf3751b1a34d1fabbcfd78d6f9c4c",
+    "bytes": 206282,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 3
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/04_Cici_高中.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Cici_高中.jpg",
+    "sha256": "ebf2c3bbca9593a5cee1a3e629a0b0d8ee51f89a5d41f6892660e891e383541f",
+    "bytes": 227562,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 4
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/05_Peter_大学.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Peter_大学.jpg",
+    "sha256": "63bcdfea96963cd2aaf19c447a26383f29a23961fadbfe35a67ed92f0595fed3",
+    "bytes": 208019,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 5
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/06_Cici_大学.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/Cici_大学.jpg",
+    "sha256": "0be15a85eb5e970ff28a7e7713c6d8468bbcc879e4216a3ac3dc3aeacd857df6",
+    "bytes": 233879,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 6
+  },
+  {
+    "file": "03_实际提交图片/20秒初次生成/07_entrance.jpg",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/references/entrance.jpg",
+    "sha256": "12215794423e0cf789aa558cd4aa89d9ed24f27b990440c0650a8de23bc8f2f9",
+    "bytes": 402742,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027025522-fbbok",
+    "image_order": 7
+  },
+  {
+    "file": "04_核对记录/20秒初次生成_提示词.txt",
+    "source": "episodes/EP01/exports/OPENING-20S-v07-test-v01/prompt.txt",
+    "sha256": "7ae4bf5f5064dc81f01cdb501e5c700c71f280f1fde6f60652a12fc2ebf28029",
+    "bytes": 2753,
+    "role": "当次生成实际提示词"
+  },
+  {
+    "file": "03_实际提交图片/11秒大学重做/01_Peter_大学.jpg",
+    "source": "episodes/EP01/exports/OPENING-UNIVERSITY-v07-retry-v01/references/Peter_大学.jpg",
+    "sha256": "6da4ea1e36f733d565f7f6b31da405ce4e22e189990b6e28539e85e617fbaa59",
+    "bytes": 161854,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027030634-mfxgt",
+    "image_order": 1
+  },
+  {
+    "file": "03_实际提交图片/11秒大学重做/02_Cici_大学.jpg",
+    "source": "episodes/EP01/exports/OPENING-UNIVERSITY-v07-retry-v01/references/Cici_大学.jpg",
+    "sha256": "e1e100a2f0ec170e4ad672be02a14d816a8e4f2db2beab9b1595feefdba8a8c3",
+    "bytes": 180801,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027030634-mfxgt",
+    "image_order": 2
+  },
+  {
+    "file": "03_实际提交图片/11秒大学重做/03_entrance.jpg",
+    "source": "episodes/EP01/exports/OPENING-UNIVERSITY-v07-retry-v01/references/entrance.jpg",
+    "sha256": "72a521df0b3ac48712167d360d84e31eaf44c4a49c2dda637e3172ce9bee08a6",
+    "bytes": 321565,
+    "role": "与保存的API请求图片字节完全一致",
+    "task_id": "cgt-20261027030634-mfxgt",
+    "image_order": 3
+  },
+  {
+    "file": "04_核对记录/11秒大学重做_提示词.txt",
+    "source": "episodes/EP01/exports/OPENING-UNIVERSITY-v07-retry-v01/prompt.txt",
+    "sha256": "fee8e6955f34c9c228703eaeb774f2db9f85eb164f6df339f640f2d4f7cddb10",
+    "bytes": 1539,
+    "role": "当次生成实际提示词"
+  },
+  {
+    "file": "素材总览.jpg",
+    "source": "assets/reference-packs/verified-assets-preview.jpg",
+    "sha256": "533a7d060c165852f5a4671df93ca3e97801b5621bf8fb2d829a694a99490b5d",
+    "bytes": 113100,
+    "role": "本次整理的索引预览；不是视频生成输入"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-23",
+  "task_id": "cgt-20261024035001-bs7bn",
+  "generation_submissions": 1,
+  "status": "succeeded",
+  "model": "doubao-seedance-2-5-260628",
+  "billed_tokens_reported": 87300,
+  "published_rate_cny_per_million_tokens": 70,
+  "estimated_cost_cny": 6.111,
+  "opening_budget_cny": 50,
+  "estimated_budget_remaining_cny": 43.889,
+  "actual_charge_verified": false,
+  "price_source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+  "output": "walkpast-v01.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "actual_duration_seconds": 4.041667,
+  "human_approved": false,
+  "human_review": {
+    "date": "2026-10-23",
+    "reviewer": "Peter",
+    "motion": "acceptable",
+    "likeness": "mediocre",
+    "proportions": "odd body proportions; head too large",
+    "decision": "pause generation pending Cici art references; not approved as final"
+  }
+}

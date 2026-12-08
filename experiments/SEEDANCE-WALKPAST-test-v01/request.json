@@ -1,0 +1,28 @@
+{
+  "model": "doubao-seedance-2-5-260628",
+  "content": [
+    {
+      "type": "text",
+      "text": "4秒写实电影试拍，单个连续镜头，无剪辑。图片1是成年男性Peter的身份参考，图片2是成年女性Cici的身份参考，严格保留各自五官、发型、成年年龄感，不能交换或融合两人的脸。两人穿各自参考图中的服装。白天柔和自然光，简洁的校园步道，背景无其他人物。固定平视机位，侧面全身双人远景，两人全程清晰可见。开头Peter在画面左侧朝右走，Cici在右侧朝左走，相距约3米，走在略微错开的平行路线上。0到2秒，两人以正常步速相向走近；约2秒时在画面中央自然擦肩而过，不发生身体碰撞；2到4秒各自沿原方向继续走开，结束时Peter在右、Cici在左。两人目视各自前方，不停步、不回头、不对视、不拥抱。自然连续步态，保持各自脸型、身材和服装一致，不变脸，不慢动作，无字幕，无对白。"
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "asset://asset-20261024031020-45hrh"
+      },
+      "role": "reference_image"
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "asset://asset-20261024031541-qb2np"
+      },
+      "role": "reference_image"
+    }
+  ],
+  "resolution": "720p",
+  "ratio": "16:9",
+  "duration": 4,
+  "generate_audio": false,
+  "watermark": false
+}

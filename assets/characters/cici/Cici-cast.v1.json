@@ -1,0 +1,51 @@
+{
+  "source": "Cici",
+  "lang": "zh",
+  "summary": "Cici 的独立真人角色美术准备，输入为四张照片。保留真实外观差异，设计可审核造型与参考图方案。不补造剧情、声音或体型。",
+  "characters": [
+    {
+      "id": "C02",
+      "name": "Cici",
+      "aliases": [],
+      "importance": "protagonist",
+      "oneLiner": "保持本人辨识度，以柔和长发与轻精致穿搭呈现灵动温柔的女主视觉形象。",
+      "persona": {
+        "gender": "女性角色呈现",
+        "ageRange": "不锁定具体年龄；沿用照片年龄外观",
+        "identity": "真人角色独立美术准备；职业和剧情未知",
+        "appearance": "柔和椭圆脸、自然面颊体积、下颌收窄但不尖；有神的双眼与柔和平缓眉形，自然鼻尖、柔和唇形，长发露额分缝。发色见照片差异记录；默认发色待选择。",
+        "personality": [
+          "灵动（视觉提案）",
+          "温柔（视觉提案）",
+          "清爽（视觉提案）"
+        ],
+        "temperament": "现代日常轻精致风为设计建议，不认定真实性格。",
+        "motivation": "未提供，不补造。",
+        "arc": "未提供，无集数制作。",
+        "relationships": [],
+        "evidence": []
+      },
+      "image": {
+        "prompt": "The same woman as the supplied real photographs, preserving facial identity and original proportions: a soft oval face with natural cheek volume, gently tapering jaw without a pointed chin, naturally attentive eyes at their original size and spacing, softly shaped brows, a natural rounded nose tip, soft lips and a gentle slight smile. Long flowing hair with a visible forehead part. A pale pink fine-knit cardigan over an ivory crewneck top. Front head-and-shoulders view, soft neutral light and a plain grey backdrop. Hair color must follow the selected reference look, not an invented nationality or identity.",
+        "promptLocal": "与真人参考照片为同一人，保持柔和椭圆面部、自然面颊、不过尖的下巴、有神的原尺寸双眼与原眼距、柔和眉形、自然圆润鼻尖、柔和嘴唇和轻微微笑。长发露额分缝。淡粉细针织开衫与乳白圆领内搭，正面头肩，中性柔光灰背景。发色按选定参考造型，不新增身份。",
+        "negativePrompt": "different identity, enlarged eyes, sharp chin, pinched nose, waxy skin, invented freckles, heavy makeup, distorted anatomy",
+        "tags": [
+          "long hair",
+          "soft light",
+          "pink cardigan",
+          "neutral background"
+        ],
+        "sheet": "Project adaptation: separate single-person photographic references, not a collage. Front head-and-shoulders primary view plus optional slight three-quarter bust and upper-body wardrobe view. Preserve real-reference identity and selected hair color. Do not invent full-body measurements."
+      },
+      "voice": {
+        "timbre": "未知；无音频，本次不设计。",
+        "pitch": "未知；无音频，本次不设计。",
+        "pace": "未知；无音频，本次不设计。",
+        "accent": "未知；无音频，本次不设计。",
+        "emotion": "未知；无音频，本次不设计。",
+        "referenceHint": "未知；无音频，本次不设计。",
+        "prompt": "Unspecified: no audio reference supplied; voice design is outside this task."
+      }
+    }
+  ]
+}

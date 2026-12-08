@@ -1,0 +1,10 @@
+{
+  "text": "你好，我叫宇轩周。我是周宇轩的克隆。",
+  "asr_text": "你好,我叫宇軒,我是周宇軒的克隆",
+  "source": "yuxuanzhou-intro-v01-raw.wav",
+  "processing": "atempo=1.02; pitch preserved",
+  "duration_seconds": 3.901,
+  "peak": 0.6905517578125,
+  "finite": true,
+  "additional_check": "Word-timestamp ASR of raw generation identified 宇 at 0.78-0.98, 軒 at 0.98-1.20, 周 at 1.52-1.76 seconds. Initial sentence-only ASR omitted 周; full raw content confirmed by second decoding. Human listening remains final check."
+}

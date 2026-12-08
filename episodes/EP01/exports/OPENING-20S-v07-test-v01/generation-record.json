@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-26",
+  "task_id": "cgt-20261027025522-fbbok",
+  "status": "succeeded",
+  "generation_submissions": 1,
+  "usage_tokens": 432900,
+  "published_rate_cny_per_million": 70,
+  "estimated_cost_cny": 30.303,
+  "estimated_cumulative_cost_cny": 36.414,
+  "estimated_budget_remaining_cny": 13.585999999999999,
+  "actual_charge_verified": false,
+  "output": "opening-20s-v07-test-v01.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration_seconds": 20.064,
+  "audio_stream": true,
+  "human_approved": false,
+  "review": [
+    "Sampled every second: early Cici walks screen-right instead of required screen-left.",
+    "Primary-school faces/body proportions read as adolescents rather than clearly 8-year-old children; primary Cici wardrobe borrows high-school sheet.",
+    "University wardrobe broadly follows supplied designs; both turn to face entrance, remain Peter-left/Cici-right, then walk forward.",
+    "Artificial center line disappears by the later university segment in sampled frames; exact wipe direction/timing not validated.",
+    "Audio stream exists; audio content not listened to. Timing is approx 20.064 seconds, not exact 20.000.",
+    "Generated entrance expansion is an artistic reconstruction, not a verified photograph."
+  ],
+  "price_source": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+}

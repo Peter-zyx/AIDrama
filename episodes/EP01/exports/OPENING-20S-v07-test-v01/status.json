@@ -1,0 +1,25 @@
+{
+  "id": "cgt-20261027025522-fbbok",
+  "model": "doubao-seedance-2-5-260628",
+  "status": "succeeded",
+  "content": {
+    "video_url": "https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedance-2-5/2132678689/Video/kobbf-22552072016202-tgc_9cf9ad806151caffff00000000000000000000198529040397120/cgt-20261027025522-fbbok.mp4"
+  },
+  "usage": {
+    "completion_tokens": 432900,
+    "total_tokens": 432900
+  },
+  "created_at": 1793040925,
+  "updated_at": 1793041181,
+  "seed": 26798,
+  "resolution": "720p",
+  "ratio": "16:9",
+  "duration": 20,
+  "framespersecond": 24,
+  "service_tier": "default",
+  "execution_expires_after": 172800,
+  "generate_audio": true,
+  "draft": false,
+  "priority": 0,
+  "output_format": "mp4"
+}

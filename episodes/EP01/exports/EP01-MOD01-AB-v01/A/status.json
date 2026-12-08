@@ -1,0 +1,25 @@
+{
+  "id": "cgt-20261028044640-aso8m",
+  "model": "doubao-seedance-2-5-260628",
+  "status": "succeeded",
+  "content": {
+    "video_url": "https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedance-2-5/2132678689/Video/m8osa-04644082016202-tgc_17495917e381caffff00000000000000000000642200431397120/cgt-20261028044640-aso8m.mp4"
+  },
+  "usage": {
+    "completion_tokens": 130500,
+    "total_tokens": 130500
+  },
+  "created_at": 1793134002,
+  "updated_at": 1793134106,
+  "seed": 90145,
+  "resolution": "720p",
+  "ratio": "16:9",
+  "duration": 6,
+  "framespersecond": 24,
+  "service_tier": "default",
+  "execution_expires_after": 172800,
+  "generate_audio": false,
+  "draft": false,
+  "priority": 0,
+  "output_format": "mp4"
+}

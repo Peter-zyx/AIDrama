@@ -1,0 +1,7 @@
+{
+  "asr_text": "你到了吗 我已经在楼下了 慢慢来 不着急",
+  "duration_seconds": 4.48,
+  "peak": 0.71002197265625,
+  "finite": true,
+  "review": "ASR and signal checks only; similarity and naturalness await user listening"
+}

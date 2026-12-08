@@ -1,0 +1,10 @@
+{
+  "status": "blocked_upload_timeout",
+  "task_id": null,
+  "generation_tasks_observed": 0,
+  "transport_attempts": 2,
+  "last_task_list_total": 1,
+  "last_task_list_only_id": "cgt-20261024035001-bs7bn",
+  "new_charge_verified": false,
+  "note": "Both transfer attempts timed out without an API response. Task listing after each showed only the previous v01 task. No provider content rejection was received. No video generated."
+}

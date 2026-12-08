@@ -1,0 +1,26 @@
+{
+  "excluded_files": [
+    ".DS_Store",
+    ".env.local",
+    "storyboard/.DS_Store",
+    "storyboard/exports/.DS_Store",
+    "art/.DS_Store",
+    "art/exports/.DS_Store",
+    "art/exports/Peter-Cici_2026-10-26视频实用素材/.DS_Store",
+    "art/exports/Peter-Cici_2026-10-26视频实用素材/01_人物原始设定/.DS_Store",
+    "characters/.DS_Store",
+    "characters/cici/.DS_Store",
+    "characters/peter/.DS_Store",
+    "characters/按年龄整理/.DS_Store",
+    "characters/按年龄整理/高中/.DS_Store",
+    "characters/按年龄整理/初中/.DS_Store",
+    "characters/按年龄整理/初中/Peter/.DS_Store",
+    "characters/按年龄整理/小学/.DS_Store"
+  ],
+  "excluded_directories": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "node_modules"
+  ]
+}

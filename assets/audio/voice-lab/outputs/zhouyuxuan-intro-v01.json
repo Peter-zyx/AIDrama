@@ -1,0 +1,9 @@
+{
+  "text": "你好，我叫周宇轩。我是周宇轩的克隆。",
+  "asr_text": "你好,我叫周宇軒,我是周宇軒的克隆",
+  "source": "zhouyuxuan-intro-v01-raw.wav",
+  "processing": "atempo=1.02; pitch preserved",
+  "duration_seconds": 3.69725,
+  "peak": 0.61859130859375,
+  "finite": true
+}

@@ -1,0 +1,355 @@
+{
+  "source": "Peter × Cici｜第一集·相遇的第一天（口述改编＋授权虚构）",
+  "params": {
+    "charsPerSecond": 4.5,
+    "actionSeconds": 2.5,
+    "tolerance": 0.15,
+    "maxLineChars": 35
+  },
+  "episodes": [
+    {
+      "ep": 1,
+      "targetSeconds": 147,
+      "hook": "开学第一天，闹铃叫醒Peter，他开始在同专业新生群中找人。",
+      "hookBeat": [
+        1,
+        1
+      ],
+      "cliff": "典礼结束，CC反问找得到路的时候还能否找Peter；定格在Peter转头、尚未回答的一刻。",
+      "beatsClaimed": [],
+      "scenes": [
+        {
+          "sceneId": "S01",
+          "characters": [
+            "C01"
+          ],
+          "flow": [
+            {
+              "action": "晨光从床边窄窄的落地窗照进来。闹铃响起，Peter 从窄床上醒来。"
+            },
+            {
+              "action": "Peter 坐起身，头发带着刚睡醒的凌乱。他拿起手机，查看屏幕。"
+            },
+            {
+              "action": "Peter 打开同专业的新生微信群，翻看成员，逐个点开资料。"
+            },
+            {
+              "action": "昵称 LILC 的资料显示对方来自江苏常州。Peter 在这份资料上停留。"
+            },
+            {
+              "action": "Peter 发送好友申请。"
+            }
+          ]
+        },
+        {
+          "sceneId": "S02",
+          "characters": [
+            "C02"
+          ],
+          "flow": [
+            {
+              "action": "CC 在床上醒来，揉了揉眼睛，头发有些凌乱。她前一晚没睡好。"
+            },
+            {
+              "action": "CC 拿起手机，看到时间也是8点，打开微信。"
+            },
+            {
+              "action": "CC 接受 Peter 的好友申请，进入聊天框。"
+            },
+            {
+              "speaker": "VO",
+              "line": "你也是常州的？",
+              "delivery": "Peter消息朗读；自然确认；与手机消息M01逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "对，武进的。",
+              "delivery": "CC消息朗读；随口回答；与手机消息M02逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "我也是。",
+              "delivery": "Peter消息朗读；自然回应；与手机消息M03逐字一致"
+            },
+            {
+              "action": "CC 在右半屏的手机界面里打开 Peter 的朋友圈，认出其中一位熟人；随后回到原聊天框。左半屏始终保留 CC。"
+            },
+            {
+              "speaker": "VO",
+              "line": "你朋友圈里那个人，是我初中同学。",
+              "delivery": "CC消息朗读；有点意外；与手机消息M04逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "也是我高中同学。",
+              "delivery": "Peter消息朗读；自然解释；与手机消息M05逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "我家在澜庭壹号，你呢？",
+              "delivery": "CC消息朗读；对照住处；与手机消息M06逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "我住云栖天境，就在你家附近。",
+              "delivery": "Peter消息朗读；自然回应；与手机消息M07逐字一致"
+            },
+            {
+              "action": "CC 读到小区名，略停后回复；不朗读心理活动。"
+            },
+            {
+              "speaker": "VO",
+              "line": "那我们两家走路才五分钟！",
+              "delivery": "CC消息朗读；发现距离很近；与手机消息M08逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "现在还住上下楼，真巧。",
+              "delivery": "Peter消息朗读；觉得巧，不煽情；与手机消息M09逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "开学典礼在哪儿，你知道吗？",
+              "delivery": "CC消息朗读；认真询问；与手机消息M10逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "我带你去，在Imperial的College咖啡馆等你。",
+              "delivery": "Peter消息朗读；自然提议，明确由自己带路；与手机消息M11逐字一致"
+            },
+            {
+              "speaker": "VO",
+              "line": "好，我过去找你。",
+              "delivery": "CC消息朗读；爽快确认；与手机消息M12逐字一致"
+            },
+            {
+              "action": "M12读完后继续保持左右等分画面2秒，再结束手机分屏。"
+            }
+          ]
+        },
+        {
+          "sceneId": "S03",
+          "characters": [
+            "C02"
+          ],
+          "flow": [
+            {
+              "action": "CC 背上书包。"
+            },
+            {
+              "action": "CC 从已经完成的开片中出现过的那座 Imperial 大门走进去。"
+            },
+            {
+              "action": "门后是宽敞的大厅。CC 往里走，学校的信息屏、接待处和展示陈设出现在她经过的空间里。"
+            },
+            {
+              "action": "College 咖啡馆位于进入大厅后的右前方。CC 朝那里走去。"
+            }
+          ]
+        },
+        {
+          "sceneId": "S04",
+          "characters": [
+            "C01",
+            "C02"
+          ],
+          "flow": [
+            {
+              "action": "CC 走进咖啡馆，里面有许多学生。背景人群面容稍作虚化，五官简化，保留学生聚集的生活感。"
+            },
+            {
+              "action": "Peter 坐在一张单人桌旁。"
+            },
+            {
+              "action": "CC 打开手机中 Peter 朋友圈里的照片，对照照片寻找。"
+            },
+            {
+              "action": "她在桌旁认出了 Peter。"
+            },
+            {
+              "action": "CC 收起用于辨认照片的手机，走到 Peter 的桌旁。"
+            },
+            {
+              "speaker": "C02",
+              "line": "Peter？",
+              "delivery": "试着确认，音量不大"
+            },
+            {
+              "action": "Peter 抬头看向她。"
+            },
+            {
+              "speaker": "C01",
+              "line": "CC？",
+              "delivery": "认出是来赴约的人"
+            },
+            {
+              "speaker": "C02",
+              "line": "嗯。我照着你朋友圈的照片找的。",
+              "delivery": "自然解释，缓解刚见面的生疏"
+            },
+            {
+              "speaker": "C01",
+              "line": "怪不得你一下就认出来了。",
+              "delivery": "稍微放松"
+            },
+            {
+              "speaker": "C02",
+              "line": "走吧，开学典礼。",
+              "delivery": "把话题落到两人的共同安排"
+            },
+            {
+              "speaker": "C01",
+              "line": "好。",
+              "delivery": "爽快回应"
+            },
+            {
+              "action": "Peter 起身，和 CC 一起走向咖啡馆出口。"
+            },
+            {
+              "speaker": "C02",
+              "line": "从哪边走？",
+              "delivery": "自然问方向"
+            },
+            {
+              "action": "Peter朝通往会场的方向示意，不再拿手机临时找路。"
+            },
+            {
+              "speaker": "C01",
+              "line": "这边，我带你过去。",
+              "delivery": "明确而自然"
+            },
+            {
+              "action": "CC放松下来，随Peter向出口迈步。"
+            },
+            {
+              "speaker": "C02",
+              "line": "好，我跟着你。",
+              "delivery": "放松下来"
+            }
+          ]
+        },
+        {
+          "sceneId": "S05",
+          "characters": [
+            "C01",
+            "C02"
+          ],
+          "flow": [
+            {
+              "action": "Peter走在前半步，引着CC沿通道前行。"
+            },
+            {
+              "action": "到转向处，Peter示意前往会场的方向，CC随他转向。"
+            },
+            {
+              "speaker": "C01",
+              "line": "这边。",
+              "delivery": "示意方向"
+            },
+            {
+              "speaker": "C01",
+              "line": "前面就是了。",
+              "delivery": "边走边提醒"
+            },
+            {
+              "action": "Peter继续领路，CC跟上；动作切到会场入口。"
+            }
+          ]
+        },
+        {
+          "sceneId": "S06",
+          "characters": [
+            "C01",
+            "C02"
+          ],
+          "flow": [
+            {
+              "action": "会场里已有许多新生。两人沿过道找到相邻的空座。"
+            },
+            {
+              "speaker": "C01",
+              "line": "坐这儿？",
+              "delivery": "低声征询"
+            },
+            {
+              "speaker": "C02",
+              "line": "行。",
+              "delivery": "自然答应"
+            },
+            {
+              "action": "两人坐下，把书包放好。CC 忍住一个哈欠。"
+            },
+            {
+              "speaker": "C01",
+              "line": "困了？",
+              "delivery": "轻声问，避免打扰周围的人"
+            },
+            {
+              "speaker": "C02",
+              "line": "昨天没睡好。",
+              "delivery": "坦然，不夸张疲惫"
+            },
+            {
+              "speaker": "C01",
+              "line": "还撑得住吗？",
+              "delivery": "关心里带一点玩笑"
+            },
+            {
+              "speaker": "C02",
+              "line": "现在醒了。",
+              "delivery": "略带笑意，随后看向台上"
+            },
+            {
+              "action": "典礼开始。两人停止交谈，和周围学生一起看向台上。"
+            },
+            {
+              "action": "台上人员发言，屏幕内容随典礼进程更换。两人坐在一起观看，跟随现场鼓掌。"
+            },
+            {
+              "action": "最后一轮掌声结束，台上人员离场，周围学生开始收拾物品。典礼结束。"
+            },
+            {
+              "speaker": "C02",
+              "line": "结束了？",
+              "delivery": "从台上收回目光"
+            },
+            {
+              "speaker": "C01",
+              "line": "嗯，走吧。",
+              "delivery": "自然回应"
+            },
+            {
+              "action": "两人拿起书包，随离席的人群走到过道边。"
+            },
+            {
+              "speaker": "C01",
+              "line": "回去的路记住了吧？",
+              "delivery": "确认她已记住来时路线"
+            },
+            {
+              "speaker": "C02",
+              "line": "记住了。",
+              "delivery": "带一点笑"
+            },
+            {
+              "speaker": "C01",
+              "line": "以后找不到路，微信叫我。",
+              "delivery": "随口说出的友好邀请，不是告白"
+            },
+            {
+              "action": "CC 背好书包，没有马上跟着人群往前走。她转过头看 Peter。"
+            },
+            {
+              "speaker": "C02",
+              "line": "那找得到路的时候呢？",
+              "delivery": "接着他的话反问；可以是玩笑，也可以是在试探能否继续同行"
+            },
+            {
+              "action": "Peter 停下脚步，转头看她，像是正要回答。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

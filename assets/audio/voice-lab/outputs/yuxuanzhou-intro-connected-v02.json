@@ -1,0 +1,9 @@
+{
+  "text": "你好，我叫宇轩周。我是周宇轩的克隆。",
+  "name_reading": "姓宇，名轩周；宇轩周三个字连贯读出",
+  "source": "yuxuanzhou-intro-v01-raw.wav",
+  "edit": "Removed 1.30–1.57 seconds within detected silence between 轩 and 周; 5 ms crossfade; atempo=1.02 preserving pitch",
+  "duration_seconds": 3.631125,
+  "peak": 0.690521240234375,
+  "finite": true
+}

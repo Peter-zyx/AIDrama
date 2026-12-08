@@ -1,0 +1,12 @@
+{
+  "source": "sample-01-gentle-v01.wav",
+  "previous_preview": "sample-01-gentle-paced-v01.wav",
+  "processing": "ffmpeg atempo=1.02 applied to original generation; pitch preserved",
+  "relative_speed_vs_previous": 1.108695652173913,
+  "duration_seconds": 4.0575833333333335,
+  "sample_rate": 24000,
+  "peak": 0.671661376953125,
+  "finite": true,
+  "user_feedback": "Prefers gentle version, requests faster and more natural",
+  "status": "Tempo edit complete; naturalness awaits listening"
+}

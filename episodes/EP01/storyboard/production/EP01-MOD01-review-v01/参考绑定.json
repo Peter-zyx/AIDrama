@@ -1,0 +1,33 @@
+[
+  {
+    "id": "R01",
+    "file": "references/Peter_大学_身份参考.png",
+    "source": "assets/reference-packs/Peter-Cici_2026-10-26视频实用素材/01_人物原始设定/Peter/Peter_大学.png",
+    "sha256": "bb7347de41e5c436b9070daab2b8954a8ff47aff4a3e7d49b44380d2a1ff2d54",
+    "status": "已查看，曾用于开头；MOD01仅提议作为身份参考，晨起造型未批准"
+  },
+  {
+    "id": "R02",
+    "file": "references/Peter-宿舍晨起基准-v01.png",
+    "status": "已生成并查看：坐姿晨起服装/宿舍基准v01，待明确批准；加入素材包不视为批准",
+    "sha256": "46247c4b9cd12828fac8c049dc410615f13334b79ccebe753b63cf723fc43815"
+  },
+  {
+    "id": "R03",
+    "file": "references/Peter-宿舍晨起基准-v01.png",
+    "status": "已生成并查看：坐姿晨起服装/宿舍基准v01，待明确批准；加入素材包不视为批准",
+    "sha256": "46247c4b9cd12828fac8c049dc410615f13334b79ccebe753b63cf723fc43815"
+  },
+  {
+    "id": "R04",
+    "file": "references/Peter-手机衣袖近景-v01.png",
+    "status": "已生成并目视检查；Peter授权补图，具体图像待审核，不代表视频生成获批",
+    "sha256": "c7f4f3fd4d449924a59127f89a9ff63658d0225cb5ed49ae2b3f577380a62e32"
+  },
+  {
+    "id": "R05",
+    "file": "references/Peter-卧床首帧-v01.png",
+    "status": "已生成并目视检查；Peter授权补图，具体图像待审核，不代表视频生成获批",
+    "sha256": "245cb52f8fadc135e245566b5b46aff3ae15504430beeec50a77a29762e6b914"
+  }
+]

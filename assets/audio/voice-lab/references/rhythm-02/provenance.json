@@ -1,0 +1,9 @@
+{
+  "source": "/Users/zhouyuxuan/Downloads/Memaco House 3.m4a",
+  "purpose": "User supplied rhythm reference for same line",
+  "transcript_note": "ASR 宇軒舟 normalized to user-specified spelling 宇轩周; homophones, not a spoken-word substitution",
+  "target": "你好，我叫宇轩周。我是周宇轩的克隆。",
+  "output": "../../outputs/yuxuanzhou-rhythm-v03-raw.wav",
+  "processing": "Qwen 1.7B Base with new audio reference; no tempo or pitch processing",
+  "checks": "Word timestamps indicate continuous 宇轩周 (0.94–1.44 sec); perceived rhythm and identity await user listening"
+}

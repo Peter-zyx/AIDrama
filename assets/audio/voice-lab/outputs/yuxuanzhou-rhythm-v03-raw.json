@@ -1,0 +1,12 @@
+{
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+  "snapshot": "a6eb4f68e4b056f1215157bb696209bc82a6db48",
+  "reference": "assets/audio/voice-lab/references/rhythm-02/reference.wav",
+  "reference_text": "你好，我叫宇轩周。我是周宇轩的克隆。",
+  "text": "你好，我叫宇轩周。我是周宇轩的克隆。",
+  "sample_rate": 24000,
+  "duration_seconds": 3.36,
+  "elapsed_seconds": 6.438639999832958,
+  "seed": 42,
+  "status": "generated; human listening review pending"
+}

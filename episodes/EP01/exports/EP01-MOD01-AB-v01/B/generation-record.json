@@ -1,0 +1,30 @@
+{
+  "id": "cgt-20261028045058-y1bot",
+  "model": "doubao-seedance-2-5-260628",
+  "status": "succeeded",
+  "usage": {
+    "completion_tokens": 130500,
+    "total_tokens": 130500
+  },
+  "duration": 6,
+  "resolution": "720p",
+  "ratio": "16:9",
+  "seed": 1701,
+  "asset": "B",
+  "estimated_cny": 9.135,
+  "actual_bill_verified": false,
+  "technical_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "24/1",
+        "duration": "6.041667"
+      }
+    ]
+  },
+  "approval": "candidate_pending_Peter_review"
+}
